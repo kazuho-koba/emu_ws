@@ -1,0 +1,45 @@
+# ROS 2 / colcon
+/build/
+/install/
+/log/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# C/C++
+*.o
+*.so
+*.a
+
+# ESP-IDF / PlatformIO
+**/build/
+**/.pio/
+**/managed_components/
+**/sdkconfig.old
+
+# ROS bag and experimental data
+*.bag
+*.db3
+*.mcap
+/rosbags/
+/data/
+/results/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.swp
+*.bak
+*~
+
+# Credentials
+.env
+.env.*
+
+# Local development records
+/notes/
