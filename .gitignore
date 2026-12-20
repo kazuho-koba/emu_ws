@@ -43,3 +43,6 @@ __pycache__/
 
 # Local development records
 /notes/
+
+# Local AI assistant instructions
+/AGENTS.md
